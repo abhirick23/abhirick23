@@ -1,11 +1,11 @@
 # Hi, I'm Abhiroop Sarkar
 
 AI/ML Engineer · RAG Systems · Distributed ML · Formal Verification  
-Bengaluru, India &nbsp;|&nbsp; abhiroop.sarkar23@gmail.com
+Mumbai, India (open to relocate) &nbsp;|&nbsp; abhiroop.sarkar23@gmail.com
 
 > Building production ML systems for GenAI, RAG, and distributed inference.  
 > Joint MSc in Data Science & AI from IIT Madras and University of Birmingham.  
-> Previously at Airbus and Axis Bank. I like clean abstractions, well-monitored systems, and cricket.
+> Previously at Gist Impact, Airbus and Axis Bank. I like clean abstractions, well-monitored systems, and cricket.
 
 ---
 
@@ -20,11 +20,11 @@ Bengaluru, India &nbsp;|&nbsp; abhiroop.sarkar23@gmail.com
 
 ## Experience
 
-**AI/ML Engineer — Gist Impact, Bengaluru** *(2024 – Present)*  
-**GenAI Research Intern — Airbus, Bangalore** *(2024)*  
-**Data Science Intern — Axis Bank, Mumbai** *(2023)*  
-**ML Research Intern — Panoculon Lab, IIT Madras Research Park** *(2023)*  
-**Research Intern (Distributed ML) — Curtin University, Malaysia** *(2021 – 2022)*
+**AI/ML Engineer, Gist Impact, Bengaluru** *(08/2025 – 04/2026)*  
+**GenAI Research Intern, Airbus, Bangalore** *(02/2025 – 07/2025)*  
+**Machine Learning Intern, Panoculon Lab, IIT Madras Research Park** *(08/2023 – 10/2023)*  
+**Data Science Intern, Axis Bank, Mumbai** *(01/2023 – 06/2023)*  
+**Research Intern (Distributed ML), Curtin University, Malaysia** *(2021 – 2022)*
 
 ---
 
@@ -37,7 +37,7 @@ Supervisor: Dr. Mirco Giacobbe, University of Birmingham
 **Anomaly Detection Using Transformers** *(2023 – 2024)*  
 Supervisor: Prof. Raghunathan Rengaswamy, RBCDSAI, IIT Madras
 
-**Distributed CNN Training — Curtin University** *(2021 – 2022)*  
+**Distributed CNN Training, Curtin University** *(2021 – 2022)*  
 Supervisor: Dr. Filbert Juwono · Published at IEEE GECOST 2022
 
 ---
@@ -66,5 +66,3 @@ G H Raisoni College of Engineering, Nagpur — CGPA: 8.60/10
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abhiroop.sarkar23@gmail.com)
 
 ---
-
-Cricket fan. Music listener. Always learning.
